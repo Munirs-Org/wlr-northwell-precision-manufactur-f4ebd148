@@ -1,0 +1,152 @@
+{
+  "postTypeSlug": "services",
+  "routePrefix": "/services",
+  "includeParentSlug": true,
+  "generatedAt": "2026-12-07T15:45:01.722Z",
+  "posts": [
+    {
+      "id": "dd0b3739-3858-4c3e-826a-6ea7d4d39f71",
+      "title": "CNC Milling",
+      "slug": "cnc-milling",
+      "url": "/services/cnc-milling",
+      "categorySlug": null,
+      "categoryName": null,
+      "tags": [],
+      "excerpt": "Precision CNC milling for complex components, prototypes, and production runs. Engineered to spec, delivered on schedule, and quality-checked at every step.",
+      "featuredImageUrl": "/assets/cpt/services-cnc-milling.webp",
+      "updatedAt": "2026-12-07T15:34:14.110Z"
+    },
+    {
+      "id": "b2f68cff-2eb3-48da-af09-4e10bba551e5",
+      "title": "CNC Turning",
+      "slug": "cnc-turning",
+      "url": "/services/cnc-turning",
+      "categorySlug": null,
+      "categoryName": null,
+      "tags": [],
+      "excerpt": "Precision cnc turning for complex, tight-tolerance components delivered on schedule.",
+      "featuredImageUrl": "/assets/cpt/services-cnc-turning.webp",
+      "updatedAt": "2026-12-07T15:34:14.232Z"
+    },
+    {
+      "id": "c977fd7d-3a94-4c1e-8654-73fdcbeb2781",
+      "title": "Precision Machining",
+      "slug": "precision-machining",
+      "url": "/services/precision-machining",
+      "categorySlug": null,
+      "categoryName": null,
+      "tags": [],
+      "excerpt": "Certified precision machining for complex components, rapid prototypes, and production runs.",
+      "featuredImageUrl": "/assets/cpt/services-precision-machining.webp",
+      "updatedAt": "2026-12-07T15:43:18.103Z"
+    },
+    {
+      "id": "330ed411-c48c-4e21-839c-d76c37368da7",
+      "title": "Sheet Metal Fabrication",
+      "slug": "sheet-metal-fabrication",
+      "url": "/services/sheet-metal-fabrication",
+      "categorySlug": null,
+      "categoryName": null,
+      "tags": [],
+      "excerpt": "Precision sheet metal fabrication for automotive, aerospace, medical, and industrial machinery applications.",
+      "featuredImageUrl": "/assets/cpt/services-sheet-metal-fabrication.webp",
+      "updatedAt": "2026-12-07T15:34:14.475Z"
+    },
+    {
+      "id": "f22f8b08-ec86-4d62-b88f-da20eaa74aaa",
+      "title": "Laser Cutting",
+      "slug": "laser-cutting",
+      "url": "/services/laser-cutting",
+      "categorySlug": null,
+      "categoryName": null,
+      "tags": [],
+      "excerpt": "Precision laser cutting for complex components and production runs.",
+      "featuredImageUrl": "/assets/cpt/services-laser-cutting.webp",
+      "updatedAt": "2026-12-07T15:34:14.718Z"
+    },
+    {
+      "id": "3f31e022-e8b5-4f84-bae2-27da699069dc",
+      "title": "Rapid Prototyping",
+      "slug": "rapid-prototyping",
+      "url": "/services/rapid-prototyping",
+      "categorySlug": null,
+      "categoryName": null,
+      "tags": [],
+      "excerpt": "From first CAD model to functional prototype, we compress development timelines without sacrificing precision.",
+      "featuredImageUrl": "/assets/cpt/services-rapid-prototyping.webp",
+      "updatedAt": "2026-12-07T15:34:13.497Z"
+    },
+    {
+      "id": "5c05247a-b6fd-4137-804e-187532658bc2",
+      "title": "Custom Tooling",
+      "slug": "custom-tooling",
+      "url": "/services/custom-tooling",
+      "categorySlug": null,
+      "categoryName": null,
+      "tags": [],
+      "excerpt": "Precision-built custom tooling engineered for demanding production environments.",
+      "featuredImageUrl": "/assets/cpt/services-custom-tooling.webp",
+      "updatedAt": "2026-12-07T15:34:14.839Z"
+    },
+    {
+      "id": "7163f89c-cce9-4c9a-877c-a5c83f4f7a5e",
+      "title": "Industrial Component Manufacturing",
+      "slug": "industrial-component-manufacturing",
+      "url": "/services/industrial-component-manufacturing",
+      "categorySlug": null,
+      "categoryName": null,
+      "tags": [],
+      "excerpt": "Precision-machined industrial components built to your exact specifications, delivered on schedule.",
+      "featuredImageUrl": "/assets/cpt/services-industrial-component-manufacturing.webp",
+      "updatedAt": "2026-12-07T15:34:13.742Z"
+    },
+    {
+      "id": "8328578a-e558-45ff-9fa6-7926008a01d4",
+      "title": "Mechanical Assembly",
+      "slug": "mechanical-assembly",
+      "url": "/services/mechanical-assembly",
+      "categorySlug": null,
+      "categoryName": null,
+      "tags": [],
+      "excerpt": "Precision mechanical assembly backed by certified quality control and dependable production timelines.",
+      "featuredImageUrl": "/assets/cpt/services-mechanical-assembly.webp",
+      "updatedAt": "2026-12-07T15:34:13.620Z"
+    },
+    {
+      "id": "e455db64-b462-4a14-824f-109aeddbd21f",
+      "title": "Reverse Engineering",
+      "slug": "reverse-engineering",
+      "url": "/services/reverse-engineering",
+      "categorySlug": null,
+      "categoryName": null,
+      "tags": [],
+      "excerpt": "Precise reverse engineering services that turn legacy parts and obsolete components into production-ready CAD models and machined replacements.",
+      "featuredImageUrl": "/assets/cpt/services-reverse-engineering.webp",
+      "updatedAt": "2026-12-07T15:34:14.353Z"
+    },
+    {
+      "id": "0c1c64cb-e3db-460b-95aa-bbfc602dd963",
+      "title": "Surface Finishing",
+      "slug": "surface-finishing",
+      "url": "/services/surface-finishing",
+      "categorySlug": null,
+      "categoryName": null,
+      "tags": [],
+      "excerpt": "Precision surface finishing that meets aerospace, automotive, and medical standards.",
+      "featuredImageUrl": "/assets/cpt/services-surface-finishing.webp",
+      "updatedAt": "2026-12-07T15:34:13.867Z"
+    },
+    {
+      "id": "9c28df22-bbc4-4423-9dc9-c7f1a656bab5",
+      "title": "Quality Inspection",
+      "slug": "quality-inspection",
+      "url": "/services/quality-inspection",
+      "categorySlug": null,
+      "categoryName": null,
+      "tags": [],
+      "excerpt": "Certified quality inspection services that protect your tolerances, timelines, and reputation.",
+      "featuredImageUrl": "/assets/cpt/services-quality-inspection.webp",
+      "updatedAt": "2026-12-07T15:34:14.596Z"
+    }
+  ]
+}
