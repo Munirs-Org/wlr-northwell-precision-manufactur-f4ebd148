@@ -1,0 +1,52 @@
+{
+  "industrial-manufacturing-precision-engineering-and-cnc-machining-columbus-ohio-united-states": {
+    "postTypeSlug": "service-areas",
+    "singularName": "Service Area",
+    "templateName": "ServiceAreaTemplate"
+  },
+  "industrial-manufacturing-precision-engineering-and-cnc-machining-columbus": {
+    "postTypeSlug": "service-areas",
+    "singularName": "Service Area",
+    "templateName": "ServiceAreaTemplate"
+  },
+  "industrial-manufacturing-precision-engineering-and-cnc-machining-cleveland": {
+    "postTypeSlug": "service-areas",
+    "singularName": "Service Area",
+    "templateName": "ServiceAreaTemplate"
+  },
+  "industrial-manufacturing-precision-engineering-and-cnc-machining-cincinnati": {
+    "postTypeSlug": "service-areas",
+    "singularName": "Service Area",
+    "templateName": "ServiceAreaTemplate"
+  },
+  "industrial-manufacturing-precision-engineering-and-cnc-machining-dayton": {
+    "postTypeSlug": "service-areas",
+    "singularName": "Service Area",
+    "templateName": "ServiceAreaTemplate"
+  },
+  "industrial-manufacturing-precision-engineering-and-cnc-machining-indianapolis": {
+    "postTypeSlug": "service-areas",
+    "singularName": "Service Area",
+    "templateName": "ServiceAreaTemplate"
+  },
+  "industrial-manufacturing-precision-engineering-and-cnc-machining-detroit": {
+    "postTypeSlug": "service-areas",
+    "singularName": "Service Area",
+    "templateName": "ServiceAreaTemplate"
+  },
+  "industrial-manufacturing-precision-engineering-and-cnc-machining-pittsburgh": {
+    "postTypeSlug": "service-areas",
+    "singularName": "Service Area",
+    "templateName": "ServiceAreaTemplate"
+  },
+  "industrial-manufacturing-precision-engineering-and-cnc-machining-chicago": {
+    "postTypeSlug": "service-areas",
+    "singularName": "Service Area",
+    "templateName": "ServiceAreaTemplate"
+  },
+  "industrial-manufacturing-precision-engineering-and-cnc-machining-united-states": {
+    "postTypeSlug": "service-areas",
+    "singularName": "Service Area",
+    "templateName": "ServiceAreaTemplate"
+  }
+}

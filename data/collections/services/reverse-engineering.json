@@ -1,0 +1,341 @@
+{
+  "id": "e455db64-b462-4a14-824f-109aeddbd21f",
+  "title": "Reverse Engineering",
+  "slug": "reverse-engineering",
+  "primaryKeyword": "reverse engineering",
+  "categoryId": null,
+  "categoryName": null,
+  "categorySlug": null,
+  "tags": [],
+  "content": {
+    "cta": {
+      "headline": "Need a Replacement Part You Can No Longer Source?",
+      "buttonLink": "/contact?service=Reverse%20Engineering",
+      "buttonText": "Request a Quote",
+      "description": "Send us your component and our engineers will deliver a verified CAD model, inspection report, and production-ready part on a timeline you can count on."
+    },
+    "faqs": [
+      {
+        "answer": "Yes. That is the most common scenario we handle. Using 3D scanning and precision measurement, we capture the part's geometry directly and reconstruct a fully dimensioned CAD model and engineering drawing, no original documentation required.",
+        "question": "Can you reverse engineer a part if I only have the physical component and no drawings?"
+      },
+      {
+        "answer": "Our scanning and CMM processes typically capture geometry within ±0.001 inch, and every first article is inspected against the reconstructed model before production release to confirm dimensional and functional accuracy.",
+        "question": "How accurate are your reverse engineered parts?"
+      },
+      {
+        "answer": "We support automotive, aerospace, medical equipment, and industrial machinery manufacturers across Columbus, Cleveland, Cincinnati, Dayton, Indianapolis, Detroit, Pittsburgh, and Chicago, with regulated-industry documentation available where required.",
+        "question": "What industries do you serve with reverse engineering?"
+      },
+      {
+        "answer": "Scan-to-model deliverables are typically completed within 24 to 72 hours depending on part complexity. Machined prototypes and production runs follow on timelines we confirm upfront, so you can plan maintenance and inventory with confidence.",
+        "question": "How long does a reverse engineering project take?"
+      }
+    ],
+    "hero": {
+      "ctaLink": "/contact?service=Reverse%20Engineering",
+      "ctaText": "Request a Quote",
+      "headline": "Reverse Engineering",
+      "subheadline": "Precise reverse engineering services that turn legacy parts and obsolete components into production-ready CAD models and machined replacements. Serving Columbus, Cleveland, Cincinnati, Dayton, Indianapolis, Detroit, Pittsburgh, and Chicago."
+    },
+    "phone": "+1 (614) 555-0142",
+    "slots": {
+      "internal_link_contact": "<a href=\"/contact\">request a reverse engineering quote</a>",
+      "internal_link_services": "<a href=\"/services\">our full range of precision manufacturing services</a>",
+      "internal_link_surface_finishing": "<a href=\"/services/surface-finishing\">surface finishing services</a>"
+    },
+    "excerpt": "Precise reverse engineering services that turn legacy parts and obsolete components into production-ready CAD models and machined replacements. Serving Columbus",
+    "process": {
+      "steps": [
+        {
+          "title": "Capture and Analyze",
+          "stepNumber": 1,
+          "description": "We scan or measure your physical component, document material properties, and identify critical functional surfaces, tolerances, and wear patterns."
+        },
+        {
+          "title": "Model and Validate",
+          "stepNumber": 2,
+          "description": "Our engineers reconstruct a parametric CAD model with full GD&T, then verify accuracy through scan-to-model deviation analysis and your functional requirements."
+        },
+        {
+          "title": "Prototype and Produce",
+          "stepNumber": 3,
+          "description": "A first article is machined and inspected for fit and performance. Once approved, we support single replacements or full production runs on dependable timelines."
+        }
+      ],
+      "headline": "Our Reverse Engineering Process"
+    },
+    "features": [
+      {
+        "title": "Metrology-Grade Accuracy",
+        "description": "High-resolution 3D scanning and CMM verification capture geometry to tight tolerances, ensuring reverse engineered parts fit and function exactly as the originals."
+      },
+      {
+        "title": "Manufacturing-Integrated Workflow",
+        "description": "Because scanning, CAD reconstruction, and CNC machining happen under one roof, models are validated for manufacturability and move to production without handoff delays."
+      },
+      {
+        "title": "Regulated-Industry Documentation",
+        "description": "Full inspection reports, material traceability, and first-article records support the compliance needs of aerospace, automotive, and medical equipment clients."
+      }
+    ],
+    "overview": [
+      "Reverse engineering is the process of capturing the exact geometry of an existing physical component and reconstructing it as a usable digital model for analysis, reproduction, or improvement. For industrial businesses across the Midwest, it solves a persistent problem: legacy equipment parts that are obsolete, undocumented, or no longer supported by the original manufacturer.",
+      "Northwell Precision Manufacturing combines high-accuracy scanning, metrology-grade measurement, and CNC machining expertise to deliver fully dimensioned CAD models, engineering drawings, and production-ready parts. Every reverse engineering project is validated against strict quality control standards, so replacement components fit and perform exactly as intended.",
+      "Our engineering team supports automotive, aerospace, medical equipment, and industrial machinery clients from Columbus, Ohio and across the United States. Whether you need a single replacement part or a full production run, we deliver dependable timelines and measurable reductions in manufacturing cost and downtime."
+    ],
+    "sections": [
+      {
+        "id": "challenge",
+        "stats": [
+          {
+            "label": "Typical dimensional capture accuracy",
+            "value": "±0.001 in"
+          },
+          {
+            "label": "Standard scan-to-model turnaround",
+            "value": "24–72 hrs"
+          }
+        ],
+        "bullets": [
+          "Reconstructs parts with no existing CAD data or drawings",
+          "Eliminates dependence on discontinued OEM supply chains",
+          "Captures wear-corrected geometry for improved fit and function",
+          "Creates a permanent digital asset for future reproduction"
+        ],
+        "eyebrow": "The Challenge",
+        "heading": "Reverse Engineering for Obsolete and Undocumented Parts",
+        "layoutHint": "split-prose",
+        "paragraphs": [
+          "Many industrial operations depend on machinery built decades ago, where original drawings are lost and OEM support has ended. When a critical gear, shaft, or housing fails, sourcing a replacement can take weeks or months, and every day of downtime carries real production cost.",
+          "Reverse engineering closes that gap. By capturing the physical part directly, we reconstruct exact geometry, tolerances, and material specifications without relying on original documentation. The result is a verified digital model that supports immediate machining, future inventory, and long-term maintainability."
+        ]
+      },
+      {
+        "id": "process-technical",
+        "table": {
+          "rows": [
+            [
+              "3D CAD Model",
+              "Parametric solid model from scan data",
+              "Machining, modification, archiving"
+            ],
+            [
+              "2D Engineering Drawing",
+              "Dimensioned print with tolerances and GD&T",
+              "Quality control, procurement"
+            ],
+            [
+              "Inspection Report",
+              "Scan-to-part deviation analysis",
+              "Fit validation, documentation"
+            ],
+            [
+              "Machined Prototype",
+              "Physical first article for verification",
+              "Fit testing before production"
+            ]
+          ],
+          "headers": [
+            "Deliverable",
+            "Description",
+            "Typical Use"
+          ]
+        },
+        "bullets": [
+          "High-resolution 3D scanning and CMM measurement",
+          "Parametric CAD reconstruction with full GD&T documentation",
+          "Material identification and hardness verification",
+          "First-article inspection before production release"
+        ],
+        "eyebrow": "How It Works",
+        "heading": "From Physical Part to Production-Ready CAD Model",
+        "layoutHint": "comparison-table",
+        "paragraphs": [
+          "Our reverse engineering workflow begins with non-contact 3D scanning and coordinate measurement to capture the component's full surface geometry. Point cloud data is then converted into parametric CAD models, with critical dimensions, tolerances, and GD&T callouts verified against functional requirements.",
+          "Because we are also a precision machining shop, the models we produce are built for manufacturability from day one. Material analysis, surface finish specification, and tolerance validation happen before any metal is cut, ensuring the finished part performs identically to, or better than, the original."
+        ]
+      },
+      {
+        "id": "outcomes",
+        "stats": [
+          {
+            "label": "Average lead time reduction vs. OEM sourcing",
+            "value": "60%+"
+          },
+          {
+            "label": "First-article inspection on every project",
+            "value": "100%"
+          }
+        ],
+        "bullets": [
+          "Reduced downtime through rapid replacement part production",
+          "Lower unit costs versus OEM legacy pricing",
+          "Digital part libraries for repeat ordering",
+          "Full inspection documentation for regulated industries"
+        ],
+        "eyebrow": "Results",
+        "heading": "Measurable Outcomes for Industrial Operations",
+        "layoutHint": "metrics-band",
+        "paragraphs": [
+          "Clients across Columbus, Detroit, Cleveland, Indianapolis, and Chicago use our reverse engineering services to cut lead times on critical spares, reduce emergency procurement costs, and extend the service life of legacy equipment. Documented digital models also reduce future engineering hours, since every subsequent replacement starts from verified data.",
+          "For aerospace and medical equipment manufacturers, reverse engineered components are produced under the same strict quality control as original production work, with full traceability and inspection records supporting your compliance requirements."
+        ]
+      },
+      {
+        "id": "criteria",
+        "bullets": [
+          "No drawings or CAD data available for the part",
+          "OEM discontinued or lead times exceed 8 weeks",
+          "Low-volume needs where new tooling is not economical",
+          "Design improvements or material upgrades desired"
+        ],
+        "eyebrow": "Decision Criteria",
+        "heading": "When Reverse Engineering Is the Right Choice",
+        "layoutHint": "checklist-grid",
+        "paragraphs": [
+          "Reverse engineering delivers the strongest return when original documentation is missing, OEM lead times are unacceptable, or part volumes are too low to justify new tooling. It is also the right path when you want to improve an existing design, correcting known wear points or updating materials for better performance.",
+          "Our engineers help you evaluate each candidate part for feasibility, cost, and risk, then recommend the most efficient path, whether that is a single machined replacement, a rapid prototype for validation, or a scheduled production run. Explore our full capabilities on our services page or learn about surface finishing options for completed components."
+        ]
+      }
+    ],
+    "serviceAreas": [
+      "Columbus, Ohio, United States",
+      "Cleveland",
+      "Cincinnati",
+      "Dayton",
+      "Indianapolis",
+      "Detroit",
+      "Pittsburgh",
+      "Chicago",
+      "United States"
+    ],
+    "featuredImageUrl": "/assets/cpt/services-reverse-engineering.webp",
+    "imagePromptVersion": 2,
+    "contentSchemaVersion": 2,
+    "relatedLinks": [
+      {
+        "label": "Industrial Manufacturing, Precision Engineering & CNC Machining in Columbus, Ohio, United States",
+        "href": "/industrial-manufacturing-precision-engineering-and-cnc-machining-columbus-ohio-united-states",
+        "kind": "service_area"
+      },
+      {
+        "label": "Industrial Manufacturing, Precision Engineering & CNC Machining in Columbus",
+        "href": "/industrial-manufacturing-precision-engineering-and-cnc-machining-columbus",
+        "kind": "service_area"
+      },
+      {
+        "label": "Industrial Manufacturing, Precision Engineering & CNC Machining in Cleveland",
+        "href": "/industrial-manufacturing-precision-engineering-and-cnc-machining-cleveland",
+        "kind": "service_area"
+      },
+      {
+        "label": "Industrial Manufacturing, Precision Engineering & CNC Machining in Cincinnati",
+        "href": "/industrial-manufacturing-precision-engineering-and-cnc-machining-cincinnati",
+        "kind": "service_area"
+      },
+      {
+        "label": "Industrial Manufacturing, Precision Engineering & CNC Machining in Dayton",
+        "href": "/industrial-manufacturing-precision-engineering-and-cnc-machining-dayton",
+        "kind": "service_area"
+      },
+      {
+        "label": "Industrial Manufacturing, Precision Engineering & CNC Machining in Indianapolis",
+        "href": "/industrial-manufacturing-precision-engineering-and-cnc-machining-indianapolis",
+        "kind": "service_area"
+      },
+      {
+        "label": "Industrial Manufacturing, Precision Engineering & CNC Machining in Detroit",
+        "href": "/industrial-manufacturing-precision-engineering-and-cnc-machining-detroit",
+        "kind": "service_area"
+      },
+      {
+        "label": "Industrial Manufacturing, Precision Engineering & CNC Machining in Pittsburgh",
+        "href": "/industrial-manufacturing-precision-engineering-and-cnc-machining-pittsburgh",
+        "kind": "service_area"
+      },
+      {
+        "label": "Industrial Manufacturing, Precision Engineering & CNC Machining in Chicago",
+        "href": "/industrial-manufacturing-precision-engineering-and-cnc-machining-chicago",
+        "kind": "service_area"
+      },
+      {
+        "label": "Industrial Manufacturing, Precision Engineering & CNC Machining in United States",
+        "href": "/industrial-manufacturing-precision-engineering-and-cnc-machining-united-states",
+        "kind": "service_area"
+      }
+    ]
+  },
+  "featuredImageUrl": "/assets/cpt/services-reverse-engineering.webp",
+  "seoMetadata": {
+    "h1": "Reverse Engineering",
+    "firstH2": "Why Choose Northwell Precision Manufacturing for Reverse Engineering",
+    "schemas": [
+      {
+        "url": "https://wlr-northwell-precision-manufactur-f4ebd148.vercel.app/services/reverse-engineering",
+        "name": "Reverse Engineering",
+        "@type": "Service",
+        "@context": "https://schema.org",
+        "provider": {
+          "name": "Northwell Precision Manufacturing",
+          "@type": "LocalBusiness",
+          "telephone": "+1 (614) 555-0142"
+        },
+        "description": "Discover reverse engineering with Northwell Precision Manufacturing. Featuring verified standards and dedicated client care in Columbus. Call us now.",
+        "serviceType": "reverse engineering"
+      },
+      {
+        "@type": "FAQPage",
+        "@context": "https://schema.org",
+        "mainEntity": [
+          {
+            "name": "Can you reverse engineer a part if I only have the physical component and no drawings?",
+            "@type": "Question",
+            "acceptedAnswer": {
+              "text": "Yes. That is the most common scenario we handle. Using 3D scanning and precision measurement, we capture the part's geometry directly and reconstruct a fully dimensioned CAD model and engineering drawing, no original documentation required.",
+              "@type": "Answer"
+            }
+          },
+          {
+            "name": "How accurate are your reverse engineered parts?",
+            "@type": "Question",
+            "acceptedAnswer": {
+              "text": "Our scanning and CMM processes typically capture geometry within ±0.001 inch, and every first article is inspected against the reconstructed model before production release to confirm dimensional and functional accuracy.",
+              "@type": "Answer"
+            }
+          },
+          {
+            "name": "What industries do you serve with reverse engineering?",
+            "@type": "Question",
+            "acceptedAnswer": {
+              "text": "We support automotive, aerospace, medical equipment, and industrial machinery manufacturers across Columbus, Cleveland, Cincinnati, Dayton, Indianapolis, Detroit, Pittsburgh, and Chicago, with regulated-industry documentation available where required.",
+              "@type": "Answer"
+            }
+          },
+          {
+            "name": "How long does a reverse engineering project take?",
+            "@type": "Question",
+            "acceptedAnswer": {
+              "text": "Scan-to-model deliverables are typically completed within 24 to 72 hours depending on part complexity. Machined prototypes and production runs follow on timelines we confirm upfront, so you can plan maintenance and inventory with confidence.",
+              "@type": "Answer"
+            }
+          }
+        ]
+      },
+      {
+        "url": "https://wlr-northwell-precision-manufactur-f4ebd148.vercel.app",
+        "name": "Northwell Precision Manufacturing",
+        "@type": "LocalBusiness",
+        "@context": "https://schema.org",
+        "telephone": "+1 (614) 555-0142",
+        "description": "Discover reverse engineering with Northwell Precision Manufacturing. Featuring verified standards and dedicated client care in Columbus. Call us now."
+      }
+    ],
+    "metaTitle": "Northwell: Reverse Engineering (Certified Experts) |...",
+    "keywordDensity": 2.6,
+    "primaryKeyword": "reverse engineering",
+    "metaDescription": "Discover reverse engineering with Northwell Precision Manufacturing. Featuring verified standards and dedicated client care in Columbus. Call us now.",
+    "focusKeywordInSlug": true
+  },
+  "updatedAt": "2026-12-07T15:43:19.449Z"
+}

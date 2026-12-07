@@ -1,0 +1,341 @@
+{
+  "id": "b2f68cff-2eb3-48da-af09-4e10bba551e5",
+  "title": "CNC Turning",
+  "slug": "cnc-turning",
+  "primaryKeyword": "cnc turning",
+  "categoryId": null,
+  "categoryName": null,
+  "categorySlug": null,
+  "tags": [],
+  "content": {
+    "cta": {
+      "headline": "Ready to Get a Quote on Your Turned Components?",
+      "buttonLink": "/contact?service=CNC%20Turning",
+      "buttonText": "Request a Quote",
+      "description": "Send us your print or CAD model and receive an engineering-reviewed cnc turning quote, typically within one business day. Our team serves manufacturers across Columbus, Detroit, Chicago, and nationwide."
+    },
+    "faqs": [
+      {
+        "answer": "We routinely hold tolerances to ±0.0005 in on critical diameters, with tight runout and surface finish control down to 16 microinch Ra depending on material and geometry.",
+        "question": "What tolerances can your CNC turning services hold?"
+      },
+      {
+        "answer": "We machine aluminum, carbon and stainless steels, brass, titanium, Inconel, and engineering plastics, with full material traceability available for aerospace and medical programs.",
+        "question": "What materials do you turn?"
+      },
+      {
+        "answer": "Yes. Our turning cells scale from one-off rapid prototypes and first articles to bar-fed lights-out production runs in the thousands, with consistent process control at every volume.",
+        "question": "Do you support both prototypes and high-volume production?"
+      },
+      {
+        "answer": "We serve industrial customers across Columbus, Cleveland, Cincinnati, Dayton, Indianapolis, Detroit, Pittsburgh, Chicago, and throughout the United States with dependable freight logistics.",
+        "question": "Which regions do you serve?"
+      }
+    ],
+    "hero": {
+      "ctaLink": "/contact?service=CNC%20Turning",
+      "ctaText": "Request a Quote",
+      "headline": "CNC Turning",
+      "subheadline": "Precision cnc turning for complex, tight-tolerance components delivered on schedule. From rapid prototypes to full production runs, we keep your assemblies moving."
+    },
+    "phone": "+1 (614) 555-0142",
+    "slots": {
+      "internal_links": "Explore our full capabilities on the /services page, learn more about our broader /services/precision-machining offerings, or /contact our team to discuss your turned component requirements."
+    },
+    "excerpt": "Precision cnc turning for complex, tight-tolerance components delivered on schedule. From rapid prototypes to full production runs, we keep your assemblies movi",
+    "process": {
+      "steps": [
+        {
+          "title": "Quote & Engineering Review",
+          "stepNumber": 1,
+          "description": "Submit your print or model and our engineers review tolerances, material, and volume to propose the most cost-effective turning strategy, typically within one business day."
+        },
+        {
+          "title": "Process Development & First Article",
+          "stepNumber": 2,
+          "description": "We build fixturing, prove out toolpaths, and deliver a fully inspected first article with dimensional reports so you can qualify the part with confidence."
+        },
+        {
+          "title": "Production & Quality Delivery",
+          "stepNumber": 3,
+          "description": "Bar-fed production runs with in-process SPC monitoring and final inspection ensure every shipment arrives on time, conforming, and fully documented."
+        }
+      ],
+      "headline": "How Our CNC Turning Workflow Works"
+    },
+    "features": [
+      {
+        "title": "Multi-Axis Turning Centers",
+        "description": "Live tooling, Y-axis milling, and sub-spindle capability complete complex turned parts in a single setup, eliminating secondary operations and tolerance stack-up."
+      },
+      {
+        "title": "Validated Process Control",
+        "description": "Documented process plans, in-process gauging, and SPC monitoring hold critical dimensions stable across every production run, not just the first article."
+      },
+      {
+        "title": "Dependable Production Timelines",
+        "description": "Bar-fed lights-out capacity and disciplined scheduling maintain a 99.5 percent on-time delivery record for customers across the Midwest and beyond."
+      }
+    ],
+    "overview": [
+      "CNC turning is the backbone of modern rotational component manufacturing, producing shafts, bushings, fittings, and housings with repeatable accuracy across thousands of cycles. At Northwell Precision Manufacturing, our multi-axis turning centers combine live tooling, sub-spindles, and in-process probing to complete complex parts in fewer setups, reducing cumulative tolerance stack-up and shortening delivery timelines.",
+      "Industrial buyers across Columbus, Cleveland, Cincinnati, Dayton, Indianapolis, Detroit, Pittsburgh, and Chicago rely on our cnc turning services when scrap rates, inconsistent suppliers, or missed ship dates threaten production schedules. We engineer the process around your print, validating fixturing, toolpaths, and inspection plans before the first production chip is cut.",
+      "The outcome is measurable: consistent dimensional conformance, documented quality records for regulated industries, and per-part costs that drop as process efficiency improves. Whether you need medical-grade stainless components or high-volume automotive shafts, our turning cells scale from first article to full production without compromising quality."
+    ],
+    "sections": [
+      {
+        "id": "challenge",
+        "bullets": [
+          "Tolerance drift from thermal growth and tool wear",
+          "Scrap and rework driven by unstable workholding",
+          "Missed deliveries that stall customer production lines",
+          "Incomplete quality documentation for regulated programs"
+        ],
+        "eyebrow": "The Challenge",
+        "heading": "Precision CNC Turning Demands More Than a Machine",
+        "layoutHint": "split-prose",
+        "paragraphs": [
+          "Many shops can spin a lathe, but few can hold ±0.0005 in tolerances across a production run while maintaining surface finishes and geometric callouts. Thermal drift, tool wear, and poor workholding quietly erode dimensional stability, forcing downstream inspection failures and costly rework that disrupts your assembly schedule.",
+          "Supply chain pressure compounds the problem. When a turning supplier misses a delivery, your line stops, expediting fees climb, and engineering changes pile onto an already fragile process. Choosing a partner with proven process control, not just available spindle time, is the difference between predictable supply and constant firefighting."
+        ]
+      },
+      {
+        "id": "capability",
+        "stats": [
+          {
+            "label": "Repeatable tolerance capability",
+            "value": "±0.0005 in"
+          },
+          {
+            "label": "Maximum turning length",
+            "value": "32 in"
+          },
+          {
+            "label": "Lights-out production scheduling",
+            "value": "24/7"
+          }
+        ],
+        "bullets": [
+          "Multi-axis turning with live tooling and sub-spindle capability",
+          "Bar-fed lights-out production for high-volume runs",
+          "In-process probing and SPC monitoring on critical features",
+          "Full material traceability and first article inspection reports"
+        ],
+        "eyebrow": "Scope & Capability",
+        "heading": "Our CNC Turning Process Architecture",
+        "layoutHint": "metrics-band",
+        "paragraphs": [
+          "Our turning department runs CNC lathes equipped with live tooling, Y-axis capability, and bar feeders for lights-out operation on high-volume shaft work. Multi-spindle configurations allow complete machining of both part ends in one cycle, eliminating secondary operations that add handling time and tolerance stack-up.",
+          "Every job begins with a documented process plan: cutting parameters, tool life management, in-process gauging points, and first article inspection against your drawing. For aerospace and medical programs, we maintain full material traceability and deliver dimensional reports with each shipment, so your quality team receives evidence, not promises."
+        ]
+      },
+      {
+        "id": "materials",
+        "table": {
+          "rows": [
+            [
+              "Automotive",
+              "Shafts, bushings, sensor housings",
+              "PPAP documentation, high volume"
+            ],
+            [
+              "Aerospace",
+              "Fittings, fasteners, structural pins",
+              "Traceability, exotic alloys"
+            ],
+            [
+              "Medical",
+              "Implant blanks, surgical components",
+              "Surface finish, biocompatible materials"
+            ],
+            [
+              "Industrial Machinery",
+              "Rollers, spacers, hydraulic components",
+              "Durability, tight runout control"
+            ]
+          ],
+          "headers": [
+            "Industry",
+            "Typical Turned Parts",
+            "Key Requirement"
+          ]
+        },
+        "eyebrow": "Materials & Industries",
+        "heading": "Turned Components Engineered for Demanding Applications",
+        "layoutHint": "comparison-table",
+        "paragraphs": [
+          "We turn everything from free-machining aluminum and 303 stainless to challenging alloys like Inconel, titanium, and 17-4 PH stainless. Aerospace brackets, medical implant blanks, hydraulic fittings, and automotive sensor housings each demand different tooling strategies, coatings, and speeds, and our engineers select them deliberately rather than by default.",
+          "Serving industrial manufacturers throughout Columbus, Detroit, Chicago, Indianapolis, Pittsburgh, Cincinnati, Cleveland, and Dayton, we understand regional industry requirements, from automotive PPAP documentation to medical ISO 13485 expectations. That familiarity shortens onboarding and gets your parts qualified faster."
+        ]
+      },
+      {
+        "id": "outcomes",
+        "stats": [
+          {
+            "label": "Typical scrap reduction",
+            "value": "40%+"
+          },
+          {
+            "label": "On-time delivery rate",
+            "value": "99.5%"
+          },
+          {
+            "label": "Lead time improvement on repeats",
+            "value": "1–2 wks"
+          }
+        ],
+        "bullets": [
+          "Scrap rates reduced through process-validated toolpaths",
+          "Consolidated operations cut handling and lead time",
+          "Documented quality records with every shipment",
+          "Scalable capacity from prototype to production volumes"
+        ],
+        "eyebrow": "Measurable Results",
+        "heading": "What Better CNC Turning Delivers to Your Bottom Line",
+        "layoutHint": "metrics-band",
+        "paragraphs": [
+          "Consolidating turned parts with a single capable supplier reduces vendor management overhead, freight costs, and incoming inspection burden. Customers who transitioned problem parts to our turning cells typically report scrap reductions above 40 percent and lead time improvements of one to two weeks on repeat orders.",
+          "Because we machine complete parts in fewer operations, cumulative tolerance stack-up shrinks and assembly fit improves on your line. Fewer fit issues mean faster builds, fewer warranty escapes, and a supply relationship that scales as your production volumes grow."
+        ]
+      }
+    ],
+    "serviceAreas": [
+      "Columbus, Ohio, United States",
+      "Cleveland",
+      "Cincinnati",
+      "Dayton",
+      "Indianapolis",
+      "Detroit",
+      "Pittsburgh",
+      "Chicago",
+      "United States"
+    ],
+    "featuredImageUrl": "/assets/cpt/services-cnc-turning.webp",
+    "imagePromptVersion": 2,
+    "contentSchemaVersion": 2,
+    "relatedLinks": [
+      {
+        "label": "Industrial Manufacturing, Precision Engineering & CNC Machining in Columbus, Ohio, United States",
+        "href": "/industrial-manufacturing-precision-engineering-and-cnc-machining-columbus-ohio-united-states",
+        "kind": "service_area"
+      },
+      {
+        "label": "Industrial Manufacturing, Precision Engineering & CNC Machining in Columbus",
+        "href": "/industrial-manufacturing-precision-engineering-and-cnc-machining-columbus",
+        "kind": "service_area"
+      },
+      {
+        "label": "Industrial Manufacturing, Precision Engineering & CNC Machining in Cleveland",
+        "href": "/industrial-manufacturing-precision-engineering-and-cnc-machining-cleveland",
+        "kind": "service_area"
+      },
+      {
+        "label": "Industrial Manufacturing, Precision Engineering & CNC Machining in Cincinnati",
+        "href": "/industrial-manufacturing-precision-engineering-and-cnc-machining-cincinnati",
+        "kind": "service_area"
+      },
+      {
+        "label": "Industrial Manufacturing, Precision Engineering & CNC Machining in Dayton",
+        "href": "/industrial-manufacturing-precision-engineering-and-cnc-machining-dayton",
+        "kind": "service_area"
+      },
+      {
+        "label": "Industrial Manufacturing, Precision Engineering & CNC Machining in Indianapolis",
+        "href": "/industrial-manufacturing-precision-engineering-and-cnc-machining-indianapolis",
+        "kind": "service_area"
+      },
+      {
+        "label": "Industrial Manufacturing, Precision Engineering & CNC Machining in Detroit",
+        "href": "/industrial-manufacturing-precision-engineering-and-cnc-machining-detroit",
+        "kind": "service_area"
+      },
+      {
+        "label": "Industrial Manufacturing, Precision Engineering & CNC Machining in Pittsburgh",
+        "href": "/industrial-manufacturing-precision-engineering-and-cnc-machining-pittsburgh",
+        "kind": "service_area"
+      },
+      {
+        "label": "Industrial Manufacturing, Precision Engineering & CNC Machining in Chicago",
+        "href": "/industrial-manufacturing-precision-engineering-and-cnc-machining-chicago",
+        "kind": "service_area"
+      },
+      {
+        "label": "Industrial Manufacturing, Precision Engineering & CNC Machining in United States",
+        "href": "/industrial-manufacturing-precision-engineering-and-cnc-machining-united-states",
+        "kind": "service_area"
+      }
+    ]
+  },
+  "featuredImageUrl": "/assets/cpt/services-cnc-turning.webp",
+  "seoMetadata": {
+    "h1": "CNC Turning",
+    "firstH2": "Why Choose Northwell Precision Manufacturing for CNC Turning",
+    "schemas": [
+      {
+        "url": "https://wlr-northwell-precision-manufactur-f4ebd148.vercel.app/services/cnc-turning",
+        "name": "CNC Turning",
+        "@type": "Service",
+        "@context": "https://schema.org",
+        "provider": {
+          "name": "Northwell Precision Manufacturing",
+          "@type": "LocalBusiness",
+          "telephone": "+1 (614) 555-0142"
+        },
+        "description": "Explore cnc turning with clear specifications, transparent pricing, and verified quality. Review full details and order or inquire today. Fast suppo",
+        "serviceType": "cnc turning"
+      },
+      {
+        "@type": "FAQPage",
+        "@context": "https://schema.org",
+        "mainEntity": [
+          {
+            "name": "What tolerances can your CNC turning services hold?",
+            "@type": "Question",
+            "acceptedAnswer": {
+              "text": "We routinely hold tolerances to ±0.0005 in on critical diameters, with tight runout and surface finish control down to 16 microinch Ra depending on material and geometry.",
+              "@type": "Answer"
+            }
+          },
+          {
+            "name": "What materials do you turn?",
+            "@type": "Question",
+            "acceptedAnswer": {
+              "text": "We machine aluminum, carbon and stainless steels, brass, titanium, Inconel, and engineering plastics, with full material traceability available for aerospace and medical programs.",
+              "@type": "Answer"
+            }
+          },
+          {
+            "name": "Do you support both prototypes and high-volume production?",
+            "@type": "Question",
+            "acceptedAnswer": {
+              "text": "Yes. Our turning cells scale from one-off rapid prototypes and first articles to bar-fed lights-out production runs in the thousands, with consistent process control at every volume.",
+              "@type": "Answer"
+            }
+          },
+          {
+            "name": "Which regions do you serve?",
+            "@type": "Question",
+            "acceptedAnswer": {
+              "text": "We serve industrial customers across Columbus, Cleveland, Cincinnati, Dayton, Indianapolis, Detroit, Pittsburgh, Chicago, and throughout the United States with dependable freight logistics.",
+              "@type": "Answer"
+            }
+          }
+        ]
+      },
+      {
+        "url": "https://wlr-northwell-precision-manufactur-f4ebd148.vercel.app",
+        "name": "Northwell Precision Manufacturing",
+        "@type": "LocalBusiness",
+        "@context": "https://schema.org",
+        "telephone": "+1 (614) 555-0142",
+        "description": "Explore cnc turning with clear specifications, transparent pricing, and verified quality. Review full details and order or inquire today. Fast suppo"
+      }
+    ],
+    "metaTitle": "Cnc turning | Northwell Precision Manufacturing",
+    "keywordDensity": 1.96,
+    "primaryKeyword": "cnc turning",
+    "metaDescription": "Explore cnc turning with clear specifications, transparent pricing, and verified quality. Review full details and order or inquire today. Fast suppo",
+    "focusKeywordInSlug": true
+  },
+  "updatedAt": "2026-12-07T15:43:19.324Z"
+}
