@@ -34,7 +34,7 @@ export default function ContactFaq() {
     <section
       id="contact-faq"
       aria-labelledby="contact-faq-heading"
-      className="w-full bg-[#f8fafc] py-20 md:py-28"
+      className="w-full bg-[#f8fafc] py-20 md:py-28 [&_*]:animate-none"
     >
       <div className="mx-auto max-w-7xl px-6 md:px-12">
         <div className="grid grid-cols-12 gap-8">
@@ -85,30 +85,38 @@ export default function ContactFaq() {
                       )}
                     </span>
                   </button>
-                  <div
-                    id={panelId}
-                    role="region"
-                    aria-labelledby={buttonId}
-                    hidden={!isOpen}
-                    className="px-6 pb-5"
-                  >
-                    <p className="text-base leading-relaxed text-slate-600">
-                      {faq.answer}
-                    </p>
-                  </div>
+                  {isOpen && (
+                    <div
+                      id={panelId}
+                      role="region"
+                      aria-labelledby={buttonId}
+                      className="px-6 pb-5"
+                    >
+                      <p className="text-base leading-relaxed text-slate-600">
+                        {faq.answer}
+                      </p>
+                    </div>
+                  )}
                 </div>
               </div>
             );
           })}
 
           <div className="col-span-12 mt-2">
-            <Link
-              href="/contact"
+            <button
+              type="button"
+              onClick={() =>
+                window.dispatchEvent(
+                  new CustomEvent("wlr:open-quote", {
+                    detail: { target: "contact", mode: "inquiry" },
+                  })
+                )
+              }
               className="inline-flex items-center gap-2 whitespace-nowrap rounded-lg bg-[#1d4ed8] px-6 py-3 text-sm font-semibold text-[var(--primary-foreground)] transition-colors hover:bg-blue-700 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-blue-600 focus-visible:ring-offset-2"
             >
               Ask Our Engineers
               <ArrowRight className="h-4 w-4" aria-hidden="true" />
-            </Link>
+            </button>
           </div>
         </div>
       </div>

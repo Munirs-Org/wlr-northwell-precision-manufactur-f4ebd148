@@ -3,22 +3,21 @@ import { MapPin, ArrowRight } from "lucide-react";
 
 const LOCATIONS = [
   "Columbus, Ohio, United States",
-  "United States",
-  "Dayton",
-  "Cincinnati",
   "Cleveland",
-  "Pittsburgh",
+  "Cincinnati",
+  "Dayton",
   "Indianapolis",
-  "Chicago",
   "Detroit",
-  "Louisville",
+  "Pittsburgh",
+  "Chicago",
+  "United States",
 ];
 
 export default function ContactMapBand() {
   return (
     <section
       aria-labelledby="service-areas-map-heading"
-      className="wlr-bg-grid relative z-0 isolate w-full bg-[#0f172a] py-20 md:py-28"
+      className="wlr-bg-grid relative z-0 isolate w-full bg-[#0f172a] py-20 md:py-28 [&_*]:animate-none"
     >
       <div className="mx-auto max-w-7xl px-6 md:px-12">
         <div className="max-w-2xl">
@@ -48,13 +47,13 @@ export default function ContactMapBand() {
         </div>
       </div>
 
-      <div className="relative mt-10 w-full">
+      {/* Full-bleed edge-to-edge live map */}
+      <div className="relative z-0 isolate mt-10 w-full">
         <iframe
-          src="https://maps.google.com/maps?q=Columbus,Ohio,United States&z=6&output=embed"
+          src="https://www.google.com/maps?q=Columbus%2C%20Ohio%2C%20United%20States&z=6&output=embed"
           title="Map of Northwell Precision Manufacturing service areas across the Midwest"
           className="h-[420px] w-full md:h-[520px]"
           style={{ border: 0 }}
-          loading="eager"
         />
         <div className="pointer-events-none absolute inset-x-0 bottom-0 flex flex-wrap gap-2 p-4">
           {LOCATIONS.map((city) => (
