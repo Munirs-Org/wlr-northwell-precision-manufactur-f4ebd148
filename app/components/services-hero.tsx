@@ -26,15 +26,16 @@ export default function ServicesHero() {
 
       <div className="relative z-10 mx-auto flex min-h-[85svh] max-w-7xl items-center px-6 py-20 md:px-12 md:py-28">
         <div className="grid grid-cols-1 items-center gap-8 md:grid-cols-12">
-          <div className="min-w-0 md:col-span-6">
+          <div className="min-w-0 md:col-span-7">
             <p className="text-xs font-semibold uppercase tracking-[0.2em] text-blue-400">
               Precision Manufacturing Services
             </p>
             <h1
               id="services-hero-heading"
-              className="mt-4 font-display text-4xl font-bold tracking-tight text-white text-balance md:text-5xl"
+              className="mt-4 font-display text-4xl font-bold leading-[1.1] tracking-tight text-white text-balance md:text-5xl"
             >
               Industrial Manufacturing, Precision Engineering &amp; CNC
+              Machining Services
             </h1>
             <p className="mt-5 max-w-prose text-base text-slate-200 md:text-lg">
               Northwell Precision delivers complex components, rapid
@@ -65,7 +66,7 @@ export default function ServicesHero() {
               </Link>
             </div>
           </div>
-          <div className="hidden md:col-span-6 md:block" aria-hidden="true" />
+          <div className="hidden md:col-span-5 md:block" aria-hidden="true" />
         </div>
       </div>
     </section>
