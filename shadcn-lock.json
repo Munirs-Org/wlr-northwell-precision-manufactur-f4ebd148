@@ -1,0 +1,85 @@
+{
+  "catalogName": "wlr-shadcn-official-catalog",
+  "license": "MIT (shadcn/ui — https://github.com/shadcn-ui/ui/blob/main/LICENSE.md). Components are source-copied into generated sites and become site-owned code.",
+  "revisionSha256": {
+    "shadcn-button": "4b8d7d848742727973c1b088af8d15f0b628272a1316f2d2fa344e73ddff9e9c",
+    "shadcn-card": "c7ebaa49ba2a0613838558f3892c5007523c2dc26d6b36a244145d454a796106",
+    "shadcn-label": "b03d6bc91da205758df87c5403d74bae4d742f1f4ac5ae0b94ad7a29ab6350ea",
+    "shadcn-input": "b1fffa12ba72ce30a291749012b47235eda110648b8106725ced22b5b31c8f1b",
+    "shadcn-textarea": "2367d3964326b19ca2355f872d08153c86932abd4b103b5fd02039a3f2cb8ae5",
+    "shadcn-separator": "4242a9fe839cae9083acff1280b7cccfda10e97bbc83283aed12d2d12bebdc6a",
+    "shadcn-badge": "0f988b37cf1c56e7ecc83b1dcf24c9af4e73ce4341da5caf2c9d9b07a551319b"
+  },
+  "items": [
+    {
+      "name": "shadcn-badge",
+      "upstream": "badge",
+      "files": [
+        {
+          "path": "components/ui/badge.tsx",
+          "sha256": "0311bb21a5dc8c1e3d70ffc35cccc375c90e2f08bb0f0dd943dad72c19ed45ff"
+        }
+      ]
+    },
+    {
+      "name": "shadcn-button",
+      "upstream": "button",
+      "files": [
+        {
+          "path": "components/ui/button.tsx",
+          "sha256": "557e27d5d3159c338da761c5aec138dcd32d313b5a55774ea8001c3f3bfc620c"
+        }
+      ]
+    },
+    {
+      "name": "shadcn-card",
+      "upstream": "card",
+      "files": [
+        {
+          "path": "components/ui/card.tsx",
+          "sha256": "39480d5b63e46554f1cfcedaa91052c848bda5c45d7a5dda80fe91e7be604fb0"
+        }
+      ]
+    },
+    {
+      "name": "shadcn-input",
+      "upstream": "input",
+      "files": [
+        {
+          "path": "components/ui/input.tsx",
+          "sha256": "7bfd0eff6c53a38c99184394a09f55e7a86c725de12d6a300fa46b3765114091"
+        }
+      ]
+    },
+    {
+      "name": "shadcn-label",
+      "upstream": "label",
+      "files": [
+        {
+          "path": "components/ui/label.tsx",
+          "sha256": "db5dfcd98a78c5b7c3c01e0bb7726a3adbf0470f4d552e777ccf4751b51e6a56"
+        }
+      ]
+    },
+    {
+      "name": "shadcn-lib-utils",
+      "upstream": "lib-utils",
+      "files": [
+        {
+          "path": "lib/utils.ts",
+          "sha256": "7c8c3dfc0cdd370d44932828eb067ef771c8fe7996693221d5d4b90af6d54f2d"
+        }
+      ]
+    },
+    {
+      "name": "shadcn-textarea",
+      "upstream": "textarea",
+      "files": [
+        {
+          "path": "components/ui/textarea.tsx",
+          "sha256": "7c7122fc969c62228c691388aa1fe8b1eafe787ac25305a7a768f77d87d3c567"
+        }
+      ]
+    }
+  ]
+}

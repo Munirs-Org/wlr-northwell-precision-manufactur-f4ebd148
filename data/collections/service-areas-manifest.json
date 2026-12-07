@@ -1,0 +1,128 @@
+{
+  "postTypeSlug": "service-areas",
+  "routePrefix": "/service-areas",
+  "includeParentSlug": false,
+  "generatedAt": "2026-12-07T15:36:00.822Z",
+  "posts": [
+    {
+      "id": "d6337335-564d-4a45-a830-8c4af9af86d8",
+      "title": "Industrial Manufacturing, Precision Engineering & CNC Machining in Columbus, Ohio, United States",
+      "slug": "industrial-manufacturing-precision-engineering-and-cnc-machining-columbus-ohio-united-states",
+      "url": "/industrial-manufacturing-precision-engineering-and-cnc-machining-columbus-ohio-united-states",
+      "categorySlug": null,
+      "categoryName": null,
+      "tags": [],
+      "excerpt": "Columbus manufacturers trust Northwell Precision Manufacturing for tight-tolerance CNC machining, metal fabrication, and engineering support.",
+      "featuredImageUrl": "/assets/cpt/8579b3746b896793.webp",
+      "updatedAt": "2026-12-07T15:34:40.834Z"
+    },
+    {
+      "id": "e51874b0-68e2-44cf-93b9-f23ee77b1b14",
+      "title": "Industrial Manufacturing, Precision Engineering & CNC Machining in Columbus",
+      "slug": "industrial-manufacturing-precision-engineering-and-cnc-machining-columbus",
+      "url": "/industrial-manufacturing-precision-engineering-and-cnc-machining-columbus",
+      "categorySlug": null,
+      "categoryName": null,
+      "tags": [],
+      "excerpt": "Precision machining, metal fabrication, and engineering support built for Columbus industrial teams.",
+      "featuredImageUrl": "/assets/cpt/65cb0860e375ce4d.webp",
+      "updatedAt": "2026-12-07T15:34:34.611Z"
+    },
+    {
+      "id": "1bafdf51-1b9e-49a6-849e-1d22cc3f80a0",
+      "title": "Industrial Manufacturing, Precision Engineering & CNC Machining in Cleveland",
+      "slug": "industrial-manufacturing-precision-engineering-and-cnc-machining-cleveland",
+      "url": "/industrial-manufacturing-precision-engineering-and-cnc-machining-cleveland",
+      "categorySlug": null,
+      "categoryName": null,
+      "tags": [],
+      "excerpt": "Cleveland manufacturers rely on Northwell Precision Manufacturing for complex components, rapid prototyping, and production runs delivered on schedule.",
+      "featuredImageUrl": "/assets/cpt/109e4013d88aaee2.webp",
+      "updatedAt": "2026-12-07T15:34:39.865Z"
+    },
+    {
+      "id": "3f2563dd-a375-4ecf-bc40-bbc4a56ec9ac",
+      "title": "Industrial Manufacturing, Precision Engineering & CNC Machining in Cincinnati",
+      "slug": "industrial-manufacturing-precision-engineering-and-cnc-machining-cincinnati",
+      "url": "/industrial-manufacturing-precision-engineering-and-cnc-machining-cincinnati",
+      "categorySlug": null,
+      "categoryName": null,
+      "tags": [],
+      "excerpt": "Precision machining, metal fabrication, and engineering support built for Cincinnati industry.",
+      "featuredImageUrl": "/assets/cpt/408ce3bd40ade89b.webp",
+      "updatedAt": "2026-12-07T15:34:57.050Z"
+    },
+    {
+      "id": "76d7e9a4-3dfc-45fe-8d23-5a1ab9793727",
+      "title": "Industrial Manufacturing, Precision Engineering & CNC Machining in Dayton",
+      "slug": "industrial-manufacturing-precision-engineering-and-cnc-machining-dayton",
+      "url": "/industrial-manufacturing-precision-engineering-and-cnc-machining-dayton",
+      "categorySlug": null,
+      "categoryName": null,
+      "tags": [],
+      "excerpt": "Precision machining and engineering support built for Dayton manufacturers. Complex components, rapid prototyping, and production runs delivered on schedule.",
+      "featuredImageUrl": "/assets/cpt/fa9d132828ae0e75.webp",
+      "updatedAt": "2026-12-07T15:35:14.756Z"
+    },
+    {
+      "id": "1d85702a-fd35-4ea6-9435-765d5f66b079",
+      "title": "Industrial Manufacturing, Precision Engineering & CNC Machining in Indianapolis",
+      "slug": "industrial-manufacturing-precision-engineering-and-cnc-machining-indianapolis",
+      "url": "/industrial-manufacturing-precision-engineering-and-cnc-machining-indianapolis",
+      "categorySlug": null,
+      "categoryName": null,
+      "tags": [],
+      "excerpt": "Precision machining and engineering support built for Indianapolis manufacturers.",
+      "featuredImageUrl": "/assets/cpt/b78f0e628e69fb94.webp",
+      "updatedAt": "2026-12-07T15:35:09.009Z"
+    },
+    {
+      "id": "83e5cd83-ce2c-4aad-a2dd-78ab53454026",
+      "title": "Industrial Manufacturing, Precision Engineering & CNC Machining in Detroit",
+      "slug": "industrial-manufacturing-precision-engineering-and-cnc-machining-detroit",
+      "url": "/industrial-manufacturing-precision-engineering-and-cnc-machining-detroit",
+      "categorySlug": null,
+      "categoryName": null,
+      "tags": [],
+      "excerpt": "Precision-machined components and engineered fabrication built for Detroit's automotive, aerospace, and industrial sectors.",
+      "featuredImageUrl": "/assets/cpt/a417d1f1bbad3b18.webp",
+      "updatedAt": "2026-12-07T15:35:21.788Z"
+    },
+    {
+      "id": "693fc7b6-dfc2-4fbf-ab69-0e148fe56e7c",
+      "title": "Industrial Manufacturing, Precision Engineering & CNC Machining in Pittsburgh",
+      "slug": "industrial-manufacturing-precision-engineering-and-cnc-machining-pittsburgh",
+      "url": "/industrial-manufacturing-precision-engineering-and-cnc-machining-pittsburgh",
+      "categorySlug": null,
+      "categoryName": null,
+      "tags": [],
+      "excerpt": "Precision CNC machining, metal fabrication, and engineering support for Pittsburgh industrial businesses.",
+      "featuredImageUrl": "/assets/cpt/927020191bc38d30.webp",
+      "updatedAt": "2026-12-07T15:35:40.473Z"
+    },
+    {
+      "id": "24df2cc8-fca1-4781-83dd-bfb91dfbd5de",
+      "title": "Industrial Manufacturing, Precision Engineering & CNC Machining in Chicago",
+      "slug": "industrial-manufacturing-precision-engineering-and-cnc-machining-chicago",
+      "url": "/industrial-manufacturing-precision-engineering-and-cnc-machining-chicago",
+      "categorySlug": null,
+      "categoryName": null,
+      "tags": [],
+      "excerpt": "Chicago manufacturers rely on Northwell Precision Manufacturing for complex components, rapid prototyping, and production runs delivered on schedule.",
+      "featuredImageUrl": "/assets/cpt/3fa47a25e48f62f7.webp",
+      "updatedAt": "2026-12-07T15:35:49.021Z"
+    },
+    {
+      "id": "f596eee8-bb5d-4baf-88df-bc3f170b02a5",
+      "title": "Industrial Manufacturing, Precision Engineering & CNC Machining in United States",
+      "slug": "industrial-manufacturing-precision-engineering-and-cnc-machining-united-states",
+      "url": "/industrial-manufacturing-precision-engineering-and-cnc-machining-united-states",
+      "categorySlug": null,
+      "categoryName": null,
+      "tags": [],
+      "excerpt": "Precision machining and metal fabrication delivered nationwide with dependable timelines.",
+      "featuredImageUrl": "/assets/cpt/e284405f29f268c3.webp",
+      "updatedAt": "2026-12-07T15:35:58.773Z"
+    }
+  ]
+}
