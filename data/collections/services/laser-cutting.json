@@ -1,0 +1,337 @@
+{
+  "id": "f22f8b08-ec86-4d62-b88f-da20eaa74aaa",
+  "title": "Laser Cutting",
+  "slug": "laser-cutting",
+  "primaryKeyword": "laser cutting",
+  "categoryId": null,
+  "categoryName": null,
+  "categorySlug": null,
+  "tags": [],
+  "content": {
+    "cta": {
+      "headline": "Request a Laser Cutting Quote",
+      "buttonLink": "/contact?service=Laser%20Cutting",
+      "buttonText": "Request a Quote",
+      "description": "Send us your drawings or CAD files and our engineering team will respond with a detailed quote within one business day. Visit /contact to get started."
+    },
+    "faqs": [
+      {
+        "answer": "We laser cut carbon steel, stainless steel, aluminum, brass, and copper in thicknesses from 0.005 inches up to 1 inch for carbon steel. Our fiber laser systems handle reflective metals like aluminum and copper with excellent edge quality.",
+        "question": "What materials can you laser cut?"
+      },
+      {
+        "answer": "Our fiber laser systems routinely hold tolerances of ±0.003 inches, depending on material type and thickness. We confirm achievable tolerances for your specific part during the engineering review.",
+        "question": "What tolerances can you hold with laser cutting?"
+      },
+      {
+        "answer": "Yes. We produce single-part prototypes with 24 to 48 hour turnaround and scale to high-volume production runs, all under the same quality control and inspection standards.",
+        "question": "Do you support both prototypes and production runs?"
+      },
+      {
+        "answer": "We provide laser cutting services to industrial businesses in Columbus, Cleveland, Cincinnati, Dayton, Indianapolis, Detroit, Pittsburgh, and Chicago, with shipping available across the United States.",
+        "question": "Which areas do you serve?"
+      }
+    ],
+    "hero": {
+      "ctaLink": "/contact?service=Laser%20Cutting",
+      "ctaText": "Request a Quote",
+      "headline": "Laser Cutting",
+      "subheadline": "Precision laser cutting for complex components and production runs. Northwell delivers tight tolerances and dependable timelines across Columbus, Cleveland, Cincinnati, Dayton, Indianapolis, Detroit, Pittsburgh, and Chicago."
+    },
+    "phone": "+1 (614) 555-0142",
+    "slots": {
+      "internalLinkContact": "Request a laser cutting quote through our /contact page and receive a response within one business day.",
+      "internalLinkServices": "Explore all precision machining and fabrication services on our /services page.",
+      "internalLinkPrototyping": "Need parts fast? Learn how our rapid prototyping process at /services/rapid-prototyping compresses development timelines."
+    },
+    "excerpt": "Precision laser cutting for complex components and production runs. Northwell delivers tight tolerances and dependable timelines across Columbus, Cleveland, Cin",
+    "process": {
+      "steps": [
+        {
+          "title": "Quote & Engineering Review",
+          "stepNumber": 1,
+          "description": "Submit your CAD files or drawings through /contact. Our engineers validate cut feasibility, recommend materials, and deliver a detailed quote within one business day."
+        },
+        {
+          "title": "Programming & Nesting",
+          "stepNumber": 2,
+          "description": "We program the cutting path and optimize nesting for maximum material utilization, then confirm specifications before any material is committed."
+        },
+        {
+          "title": "Cutting, Inspection & Delivery",
+          "stepNumber": 3,
+          "description": "Parts are laser cut, inspected against your specifications, and packaged for on-time delivery to facilities across Ohio, Indiana, Michigan, Pennsylvania, and Illinois."
+        }
+      ],
+      "headline": "Our Laser Cutting Process"
+    },
+    "features": [
+      {
+        "title": "Fiber Laser Precision",
+        "description": "Advanced fiber laser systems cut carbon steel, stainless, aluminum, brass, and copper with tolerances down to ±0.003 inches and oxide-free edges."
+      },
+      {
+        "title": "Engineering-Led Review",
+        "description": "Every design receives a manufacturing feasibility review, nesting optimization, and design-for-manufacturing feedback before production begins."
+      },
+      {
+        "title": "Prototype to Production",
+        "description": "From single-part prototypes to full production runs, we scale capacity while holding quality and lead time commitments."
+      }
+    ],
+    "overview": [
+      "Laser cutting is a non-contact thermal cutting process that uses a focused, high-power beam to melt, burn, or vaporize material along a programmed path. For industrial manufacturers, it offers a way to produce intricate profiles, clean edges, and repeatable geometries in sheet and plate metal without the tooling costs associated with stamping or die work.",
+      "Northwell Precision Manufacturing operates fiber laser systems engineered for automotive, aerospace, medical equipment, and industrial machinery applications. Our engineers work from your CAD files or engineering drawings, optimize nesting for material utilization, and validate every cut against strict quality control standards, helping you reduce manufacturing costs while maintaining consistent product quality.",
+      "Whether you need rapid prototyping of a single bracket or sustained production runs of thousands of parts, our laser cutting services scale with your program. We serve industrial businesses across Columbus, Cleveland, Cincinnati, Dayton, Indianapolis, Detroit, Pittsburgh, and Chicago with dependable lead times and responsive engineering support."
+    ],
+    "sections": [
+      {
+        "id": "challenge",
+        "stats": [
+          {
+            "label": "Cut tolerance capability",
+            "value": "±0.003 in"
+          },
+          {
+            "label": "Max plate thickness",
+            "value": "1 in"
+          },
+          {
+            "label": "Typical prototype turnaround",
+            "value": "24-48 hrs"
+          }
+        ],
+        "bullets": [
+          "Tolerances down to ±0.003 inches",
+          "No custom tooling required",
+          "Engineering review on every job",
+          "Serves automotive, aerospace, medical, and industrial sectors"
+        ],
+        "eyebrow": "Context & Baseline",
+        "heading": "Why Choose Northwell Precision Manufacturing for Laser Cutting",
+        "layoutHint": "split-prose",
+        "paragraphs": [
+          "Traditional cutting methods struggle with complex geometries, thin-gauge materials, and hard-to-machine alloys. Mechanical shearing distorts edges, plasma cutting sacrifices precision, and custom tooling drives up cost for low-volume work. Laser cutting solves these problems by delivering burr-minimized edges and tolerances as tight as ±0.003 inches without part-specific tooling.",
+          "Our facility pairs fiber laser technology with certified manufacturing engineers who review every design for cut feasibility, heat-affected zone management, and material efficiency. That combination of advanced equipment and engineering oversight is what separates a job shop from a true manufacturing partner."
+        ]
+      },
+      {
+        "id": "capabilities",
+        "table": {
+          "rows": [
+            [
+              "Carbon steel",
+              "0.005 in – 1.0 in",
+              "Brackets, frames, machinery components"
+            ],
+            [
+              "Stainless steel",
+              "0.005 in – 0.75 in",
+              "Medical equipment, food-grade parts"
+            ],
+            [
+              "Aluminum",
+              "0.005 in – 0.5 in",
+              "Automotive, aerospace structures"
+            ],
+            [
+              "Brass & copper",
+              "0.005 in – 0.25 in",
+              "Electrical contacts, heat exchangers"
+            ]
+          ],
+          "headers": [
+            "Material",
+            "Thickness Range",
+            "Typical Applications"
+          ]
+        },
+        "eyebrow": "Scope & Execution",
+        "heading": "Laser Cutting Capabilities and Material Range",
+        "layoutHint": "comparison-table",
+        "paragraphs": [
+          "Our fiber laser systems cut carbon steel, stainless steel, aluminum, brass, and copper across a wide thickness range. Fiber technology delivers superior performance on reflective metals like aluminum and copper, with faster cutting speeds and lower operating costs than legacy CO2 platforms. High-pressure nitrogen assist produces oxide-free edges ready for welding or finishing.",
+          "Every job is programmed with optimized nesting to maximize sheet utilization and minimize waste. We support DXF, DWG, and STEP file formats, and our team can assist with design-for-manufacturing feedback before a single cut is made, reducing revisions and accelerating your production schedule."
+        ]
+      },
+      {
+        "id": "outcomes",
+        "stats": [
+          {
+            "label": "Typical material savings via nesting",
+            "value": "15-25%"
+          },
+          {
+            "label": "First-pass quality target",
+            "value": "99.5%"
+          },
+          {
+            "label": "Repeatable precision",
+            "value": "±0.003 in"
+          }
+        ],
+        "eyebrow": "Deliverables & Results",
+        "heading": "Measurable Outcomes from Our Laser Cutting Services",
+        "layoutHint": "metrics-band",
+        "paragraphs": [
+          "Clients partner with Northwell to cut material waste, compress lead times, and stabilize part quality. Optimized nesting typically improves sheet utilization by 15 to 25 percent, while in-process inspection and first-article validation ensure every production run matches the approved specification. Documented quality records support aerospace and medical compliance requirements.",
+          "Because laser cutting is non-contact, parts leave the machine with minimal distortion and no tooling wear to account for across long runs. That consistency reduces downstream secondary operations, lowering total cost per part and helping your team hit assembly and delivery deadlines with confidence."
+        ]
+      },
+      {
+        "id": "criteria",
+        "bullets": [
+          "Verify tolerance and thickness capabilities in writing",
+          "Confirm material traceability and inspection records",
+          "Assess prototype-to-production scalability",
+          "Review lead time commitments and communication practices"
+        ],
+        "eyebrow": "Decision Criteria",
+        "heading": "How to Evaluate a Laser Cutting Partner",
+        "layoutHint": "checklist-grid",
+        "paragraphs": [
+          "When comparing laser cutting suppliers, look beyond machine specs. Ask about engineering support, material traceability, inspection documentation, and capacity for both prototypes and production volumes. A partner who can move seamlessly from a first article to a 10,000-piece run eliminates the cost and risk of re-qualifying a second vendor mid-program.",
+          "Northwell Precision Manufacturing combines advanced fiber laser technology, in-house engineering, and strict quality control under one roof. We serve industrial businesses throughout Columbus, Cleveland, Cincinnati, Dayton, Indianapolis, Detroit, Pittsburgh, and Chicago, and we welcome the chance to quote your next project."
+        ]
+      }
+    ],
+    "serviceAreas": [
+      "Columbus, Ohio, United States",
+      "Cleveland",
+      "Cincinnati",
+      "Dayton",
+      "Indianapolis",
+      "Detroit",
+      "Pittsburgh",
+      "Chicago",
+      "United States"
+    ],
+    "featuredImageUrl": "/assets/cpt/services-laser-cutting.webp",
+    "imagePromptVersion": 2,
+    "contentSchemaVersion": 2,
+    "relatedLinks": [
+      {
+        "label": "Industrial Manufacturing, Precision Engineering & CNC Machining in Columbus, Ohio, United States",
+        "href": "/industrial-manufacturing-precision-engineering-and-cnc-machining-columbus-ohio-united-states",
+        "kind": "service_area"
+      },
+      {
+        "label": "Industrial Manufacturing, Precision Engineering & CNC Machining in Columbus",
+        "href": "/industrial-manufacturing-precision-engineering-and-cnc-machining-columbus",
+        "kind": "service_area"
+      },
+      {
+        "label": "Industrial Manufacturing, Precision Engineering & CNC Machining in Cleveland",
+        "href": "/industrial-manufacturing-precision-engineering-and-cnc-machining-cleveland",
+        "kind": "service_area"
+      },
+      {
+        "label": "Industrial Manufacturing, Precision Engineering & CNC Machining in Cincinnati",
+        "href": "/industrial-manufacturing-precision-engineering-and-cnc-machining-cincinnati",
+        "kind": "service_area"
+      },
+      {
+        "label": "Industrial Manufacturing, Precision Engineering & CNC Machining in Dayton",
+        "href": "/industrial-manufacturing-precision-engineering-and-cnc-machining-dayton",
+        "kind": "service_area"
+      },
+      {
+        "label": "Industrial Manufacturing, Precision Engineering & CNC Machining in Indianapolis",
+        "href": "/industrial-manufacturing-precision-engineering-and-cnc-machining-indianapolis",
+        "kind": "service_area"
+      },
+      {
+        "label": "Industrial Manufacturing, Precision Engineering & CNC Machining in Detroit",
+        "href": "/industrial-manufacturing-precision-engineering-and-cnc-machining-detroit",
+        "kind": "service_area"
+      },
+      {
+        "label": "Industrial Manufacturing, Precision Engineering & CNC Machining in Pittsburgh",
+        "href": "/industrial-manufacturing-precision-engineering-and-cnc-machining-pittsburgh",
+        "kind": "service_area"
+      },
+      {
+        "label": "Industrial Manufacturing, Precision Engineering & CNC Machining in Chicago",
+        "href": "/industrial-manufacturing-precision-engineering-and-cnc-machining-chicago",
+        "kind": "service_area"
+      },
+      {
+        "label": "Industrial Manufacturing, Precision Engineering & CNC Machining in United States",
+        "href": "/industrial-manufacturing-precision-engineering-and-cnc-machining-united-states",
+        "kind": "service_area"
+      }
+    ]
+  },
+  "featuredImageUrl": "/assets/cpt/services-laser-cutting.webp",
+  "seoMetadata": {
+    "h1": "Laser Cutting",
+    "firstH2": "Why Choose Northwell Precision Manufacturing for Laser Cutting",
+    "schemas": [
+      {
+        "url": "https://wlr-northwell-precision-manufactur-f4ebd148.vercel.app/services/laser-cutting",
+        "name": "Laser Cutting",
+        "@type": "Service",
+        "@context": "https://schema.org",
+        "provider": {
+          "name": "Northwell Precision Manufacturing",
+          "@type": "LocalBusiness",
+          "telephone": "+1 (614) 555-0142"
+        },
+        "description": "Explore laser cutting with clear specifications, transparent pricing, and verified quality. Review full details and order or inquire today. Fast sup",
+        "serviceType": "laser cutting"
+      },
+      {
+        "@type": "FAQPage",
+        "@context": "https://schema.org",
+        "mainEntity": [
+          {
+            "name": "What materials can you laser cut?",
+            "@type": "Question",
+            "acceptedAnswer": {
+              "text": "We laser cut carbon steel, stainless steel, aluminum, brass, and copper in thicknesses from 0.005 inches up to 1 inch for carbon steel. Our fiber laser systems handle reflective metals like aluminum and copper with excellent edge quality.",
+              "@type": "Answer"
+            }
+          },
+          {
+            "name": "What tolerances can you hold with laser cutting?",
+            "@type": "Question",
+            "acceptedAnswer": {
+              "text": "Our fiber laser systems routinely hold tolerances of ±0.003 inches, depending on material type and thickness. We confirm achievable tolerances for your specific part during the engineering review.",
+              "@type": "Answer"
+            }
+          },
+          {
+            "name": "Do you support both prototypes and production runs?",
+            "@type": "Question",
+            "acceptedAnswer": {
+              "text": "Yes. We produce single-part prototypes with 24 to 48 hour turnaround and scale to high-volume production runs, all under the same quality control and inspection standards.",
+              "@type": "Answer"
+            }
+          },
+          {
+            "name": "Which areas do you serve?",
+            "@type": "Question",
+            "acceptedAnswer": {
+              "text": "We provide laser cutting services to industrial businesses in Columbus, Cleveland, Cincinnati, Dayton, Indianapolis, Detroit, Pittsburgh, and Chicago, with shipping available across the United States.",
+              "@type": "Answer"
+            }
+          }
+        ]
+      },
+      {
+        "url": "https://wlr-northwell-precision-manufactur-f4ebd148.vercel.app",
+        "name": "Northwell Precision Manufacturing",
+        "@type": "LocalBusiness",
+        "@context": "https://schema.org",
+        "telephone": "+1 (614) 555-0142",
+        "description": "Explore laser cutting with clear specifications, transparent pricing, and verified quality. Review full details and order or inquire today. Fast sup"
+      }
+    ],
+    "metaTitle": "Laser Cutting by Northwell Precision Manufacturing |...",
+    "keywordDensity": 3.03,
+    "primaryKeyword": "laser cutting",
+    "metaDescription": "Explore laser cutting with clear specifications, transparent pricing, and verified quality. Review full details and order or inquire today. Fast sup",
+    "focusKeywordInSlug": true
+  },
+  "updatedAt": "2026-12-07T17:12:57.671Z"
+}
