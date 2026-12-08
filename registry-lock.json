@@ -1,0 +1,189 @@
+{
+  "lockfileVersion": 3,
+  "registry": {
+    "name": "wlr-site-registry",
+    "version": "0.3.3",
+    "resolvedRef": "d0f68709546f2f14a8ea636a970d4fe91d13078c"
+  },
+  "items": [
+    {
+      "name": "bind-analytics",
+      "type": "registry:lib",
+      "version": "0.3.3",
+      "files": [
+        {
+          "source": "lib/bind-analytics.ts",
+          "target": "lib/bind-analytics.ts",
+          "hash": "55cf76cbaeb18f7a4379bf4e408194f60d759f4faa7adf042c4819ce09515abd"
+        }
+      ],
+      "dependencies": [],
+      "registryDependencies": [],
+      "anchor": null
+    },
+    {
+      "name": "button",
+      "type": "registry:ui",
+      "version": "0.3.3",
+      "files": [
+        {
+          "source": "components/button.tsx",
+          "target": "components/ui/button.tsx",
+          "hash": "eec1389708fa070a4538e07224f2360cdb438509d74956703d499b55781b1a84"
+        }
+      ],
+      "dependencies": [],
+      "registryDependencies": [],
+      "anchor": "wlr-button"
+    },
+    {
+      "name": "card",
+      "type": "registry:ui",
+      "version": "0.3.3",
+      "files": [
+        {
+          "source": "components/card.tsx",
+          "target": "components/ui/card.tsx",
+          "hash": "d9c2c85e60c1fdef507bd007fa70cc79de6b33e34a911ced47d9665a898cc250"
+        }
+      ],
+      "dependencies": [
+        "clsx@^2.1.1"
+      ],
+      "registryDependencies": [],
+      "anchor": "wlr-card"
+    },
+    {
+      "name": "hero-block",
+      "type": "registry:block",
+      "version": "0.3.3",
+      "files": [
+        {
+          "source": "blocks/hero-block.tsx",
+          "target": "components/blocks/hero-block.tsx",
+          "hash": "4958fb20710110466ce4a2c19fa48cb75c64325775d82bc9173a2c455c2703c9"
+        }
+      ],
+      "dependencies": [],
+      "registryDependencies": [
+        "button",
+        "use-analytics",
+        "wlr-theme"
+      ],
+      "anchor": "wlr-hero-block"
+    },
+    {
+      "name": "use-analytics",
+      "type": "registry:hook",
+      "version": "0.3.3",
+      "files": [
+        {
+          "source": "hooks/use-analytics.ts",
+          "target": "hooks/use-analytics.ts",
+          "hash": "227202f824ce7fb646673840db23a33028aef1cde6812515232e33d9338fdd9b"
+        }
+      ],
+      "dependencies": [],
+      "registryDependencies": [],
+      "anchor": null
+    },
+    {
+      "name": "wlr-footer",
+      "type": "registry:block",
+      "version": "0.3.3",
+      "files": [
+        {
+          "source": "components/chrome/wlr-footer.tsx",
+          "target": "components/chrome/wlr-footer.tsx",
+          "hash": "a8fdd325a91fa9c6bfdf398edf0ff0cdcd6aa4431c2b7543cf31daef0d520740"
+        }
+      ],
+      "dependencies": [],
+      "registryDependencies": [
+        "wlr-theme"
+      ],
+      "anchor": "wlr-footer"
+    },
+    {
+      "name": "wlr-header",
+      "type": "registry:block",
+      "version": "0.3.3",
+      "files": [
+        {
+          "source": "components/chrome/wlr-header.tsx",
+          "target": "components/chrome/wlr-header.tsx",
+          "hash": "c313fd1bca2a3e43449d01005e7bdb20953a0edb4aa743fc5bb228a8846b0e23"
+        }
+      ],
+      "dependencies": [],
+      "registryDependencies": [
+        "wlr-nav",
+        "button",
+        "use-analytics",
+        "wlr-theme"
+      ],
+      "anchor": "wlr-header"
+    },
+    {
+      "name": "wlr-nav",
+      "type": "registry:block",
+      "version": "0.3.3",
+      "files": [
+        {
+          "source": "components/chrome/wlr-nav.tsx",
+          "target": "components/chrome/wlr-nav.tsx",
+          "hash": "73d4d1c4fc65da689b0c31504679ac63917d9624922016f06eb6d4dd4afe21b4"
+        },
+        {
+          "source": "components/chrome/wlr-nav-link.tsx",
+          "target": "components/chrome/wlr-nav-link.tsx",
+          "hash": "955a8ce534574387515effe46cba14cee7f11d456c34b3a148f8c43329ef37d6"
+        }
+      ],
+      "dependencies": [],
+      "registryDependencies": [
+        "wlr-theme"
+      ],
+      "anchor": "wlr-nav"
+    },
+    {
+      "name": "wlr-theme",
+      "type": "registry:theme",
+      "version": "0.3.3",
+      "files": [
+        {
+          "source": "styles/wlr-tokens.css",
+          "target": "styles/wlr-tokens.css",
+          "hash": "52c3cb5d21cf6fa25e9b06bd848ce1c3372012205d6c640085026b31c6282c7a"
+        }
+      ],
+      "dependencies": [],
+      "registryDependencies": [],
+      "anchor": null
+    },
+    {
+      "name": "wlr-themed-footer",
+      "type": "registry:block",
+      "version": "0.3.3",
+      "files": [
+        {
+          "source": "components/chrome/wlr-themed-footer.tsx",
+          "target": "components/chrome/wlr-themed-footer.tsx",
+          "hash": "ce8349803599c4ae6b4642a7ac35587e6fdbdc1da305e13292c22440a4128b84"
+        }
+      ],
+      "dependencies": [],
+      "registryDependencies": [
+        "wlr-footer",
+        "wlr-theme"
+      ],
+      "anchor": null
+    }
+  ],
+  "tokens": {
+    "name": "wlr-theme",
+    "version": "0.3.3",
+    "cssVarsHash": "52c3cb5d21cf6fa25e9b06bd848ce1c3372012205d6c640085026b31c6282c7a"
+  },
+  "configHash": "795f7b7ad09eab8aae7ce06aabba35882c4a40fb1bbddc0d37e23ace9a1f9561"
+}
